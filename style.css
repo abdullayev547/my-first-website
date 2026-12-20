@@ -1,0 +1,31 @@
+body {
+  background-color: lightblue;
+  font-family: Arial;
+}
+
+h1 {
+  color: darkblue;
+  text-align: center;
+}
+button {
+  background-color: green;
+  color: white;
+  font-size: 20px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: darkgreen;
+}
+
+li {
+  font-size: 20px;
+  color: navy;
+}
+input[type="number"] {
+  width: 100px;
+  margin: 5px;
+}
